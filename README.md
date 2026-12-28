@@ -11,6 +11,7 @@ Personal meta repo — reproducible setup for my local tooling and workflows.
 | [`simple-english/`](./simple-english/) | Claude Code skill: write or rewrite technical text under the rules of ASD-STE100 Simplified Technical English. Vendored from [SimpleEnglish](https://github.com/kgheacock/SimpleEnglish). |
 | [`task-spec/`](./task-spec/) | Claude Code skill: write a short design spec per task under `tasks/{backlog,ongoing,complete}` — three compared approaches, one decision, and a definition of done an outside reviewer can verify. |
 | [`task-implement/`](./task-implement/) | Claude Code skill: deliver a task-spec — branch, move it to `tasks/ongoing`, implement it, raise a PR to main that links back to the spec, and push that link into the spec. |
+| [`supervisor/`](./supervisor/) | Claude Code skill: the main session delegates work to background subagents and stays free to chat. |
 
 ## Claude Code skills — quick bootstrap
 
@@ -24,6 +25,7 @@ cd meta
 ./simple-english/install.sh
 ./task-spec/install.sh
 ./task-implement/install.sh
+./supervisor/install.sh
 ```
 
 The script is safe to re-run. It refuses to replace a real directory at the
