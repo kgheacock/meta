@@ -3,3 +3,4 @@ gp=git push
 gfa=git fetch --all
 gswc X=git switch -c X
 gc=git commit
+gpr=gh pr create --draft --base main --fill
